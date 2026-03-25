@@ -1,0 +1,6 @@
+WITH vs WITHOUT symmetry breaking summary
+Totals: WITH time=13.843007 s, count=605 | WITHOUT time=15.025401 s, count=1165
+r=1: WITH count=0 time=1.813274 s | WITHOUT count=0 time=1.718473 s
+r=2: WITH count=10 time=3.835648 s | WITHOUT count=10 time=3.832108 s
+r=3: WITH count=595 time=8.194085 s | WITHOUT count=1155 time=9.474820 s
+Geomean speedup (WITHOUT/WITH): 1.030662x -> WITH symmetry breaking faster on average

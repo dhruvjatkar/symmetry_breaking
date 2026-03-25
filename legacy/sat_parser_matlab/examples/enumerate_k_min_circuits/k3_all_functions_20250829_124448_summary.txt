@@ -1,0 +1,6 @@
+Speed comparison: WITH symmetry breaking vs WITHOUT
+Functions compared (solved by both): 256
+Mean time: WITH=0.6618s, WITHOUT=0.5461s
+Median time: WITH=0.4771s, WITHOUT=0.4033s
+Geomean speedup (WITHOUT/WITH): 0.852x -> WITHOUT symmetry breaking faster on average
+Wins: WITH SB=63, WITHOUT SB=186, ties=7
